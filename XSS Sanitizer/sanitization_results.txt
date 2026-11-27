@@ -1,0 +1,42 @@
+DAY 21 - XSS SANITIZATION REPORT
+Scan Time: 2026-11-21 12:25:12.953346
+============================================================
+
+Line: 1
+Status: NORMAL
+Original Input: Hello, welcome to my website!
+Sanitized Input: Hello, welcome to my website!
+Detected Patterns: None
+------------------------------------------------------------
+Line: 2
+Status: SUSPICIOUS
+Original Input: <script>alert('XSS')</script>
+Sanitized Input: &lt;script&gt;alert(&#x27;XSS&#x27;)&lt;/script&gt;
+Detected Patterns:
+- <script\b
+------------------------------------------------------------
+Line: 3
+Status: SUSPICIOUS
+Original Input: <img src=x onerror=alert('XSS')>
+Sanitized Input: &lt;img src=x onerror=alert(&#x27;XSS&#x27;)&gt;
+Detected Patterns:
+- <img\b
+- \bonerror\s*=
+------------------------------------------------------------
+Line: 4
+Status: NORMAL
+Original Input: Normal user comment: Great website!
+Sanitized Input: Normal user comment: Great website!
+Detected Patterns: None
+------------------------------------------------------------
+Line: 5
+Status: SUSPICIOUS
+Original Input: <a href="javascript:alert('XSS')">Click me</a>
+Sanitized Input: &lt;a href=&quot;javascript:alert(&#x27;XSS&#x27;)&quot;&gt;Click me&lt;/a&gt;
+Detected Patterns:
+- javascript\s*:
+------------------------------------------------------------
+
+Total inputs analyzed: 5
+Suspicious inputs: 3
+Normal inputs: 2

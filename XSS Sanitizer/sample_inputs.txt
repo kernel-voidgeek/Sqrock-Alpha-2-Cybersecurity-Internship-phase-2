@@ -1,0 +1,5 @@
+Hello, welcome to my website!
+<script>alert('XSS')</script>
+<img src=x onerror=alert('XSS')>
+Normal user comment: Great website!
+<a href="javascript:alert('XSS')">Click me</a>

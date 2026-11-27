@@ -1,0 +1,10 @@
+admin
+login
+dashboard
+robots.txt
+uploads
+backup
+config
+test
+api
+admin.php

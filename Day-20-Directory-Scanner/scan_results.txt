@@ -1,0 +1,18 @@
+DAY 20 - WEB DIRECTORY SCAN REPORT
+Scan Time: 2026-11-20 15:44:42.567970
+Target: http://127.0.0.1:8000/
+============================================================
+
+Path: admin
+URL: http://127.0.0.1:8000/admin
+HTTP Status: 200
+Response Size: 133
+------------------------------------------------------------
+Path: login
+URL: http://127.0.0.1:8000/login
+HTTP Status: 200
+Response Size: 133
+------------------------------------------------------------
+
+Total paths checked: 10
+Accessible paths found: 2

@@ -1,0 +1,32 @@
+SQROCK CYBERSECURITY - DAY 26
+FAILED LOGIN ATTEMPT DETECTOR
+=================================================================
+Analysis Time: 2026-11-27 11:56:16.722085
+
+AUTHENTICATION SUMMARY
+-----------------------------------------------------------------
+Total Failed Logins: 8
+Total Successful Logins: 1
+Unique Source IPs: 2
+Alert Threshold: 5
+
+FAILED LOGIN DETAILS
+-----------------------------------------------------------------
+IP Address: 192.168.1.50
+Failed Attempts: 6
+
+IP Address: 10.0.0.25
+Failed Attempts: 2
+
+SUCCESSFUL LOGIN DETAILS
+-----------------------------------------------------------------
+IP Address: 192.168.1.20
+Successful Attempts: 1
+
+SECURITY ALERTS
+-----------------------------------------------------------------
+[!] POTENTIAL BRUTE-FORCE ACTIVITY
+Source IP: 192.168.1.50
+Failed Attempts: 6
+
+=================================================================

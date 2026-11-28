@@ -1,0 +1,48 @@
+SQROCK CYBERSECURITY - DAY 28
+WINDOWS/LINUX SECURITY LOG ANALYZER
+=================================================================
+Analysis Time: 2026-11-27 12:52:15.162044
+Total Events Analyzed: 10
+
+EVENT SUMMARY
+-----------------------------------------------------------------
+Failed Login: 5
+Successful Login: 2
+Account Lockout: 1
+User Created: 1
+Special Privileges Assigned: 1
+
+FAILED LOGIN IP SUMMARY
+-----------------------------------------------------------------
+IP: 192.168.1.50 | Failed Attempts: 3
+IP: 10.0.0.25 | Failed Attempts: 2
+
+SECURITY FINDINGS
+-----------------------------------------------------------------
+[HIGH] Account Lockout
+User: admin
+Source IP: 192.168.1.50
+Details: A user account was locked out
+
+[MEDIUM] User Created
+User: newuser
+Source IP: 192.168.1.30
+Details: A user account was created
+
+[HIGH] Special Privileges Assigned
+User: admin
+Source IP: 192.168.1.20
+Details: Special privileges assigned to new logon
+
+[HIGH] Repeated Failed Logins
+User: Multiple
+Source IP: 192.168.1.50
+Details: 3 failed login attempts from the same IP address
+
+
+RISK SUMMARY
+-----------------------------------------------------------------
+High Severity: 3
+Medium Severity: 6
+Low Severity: 0
+=================================================================

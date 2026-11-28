@@ -1,0 +1,271 @@
+SQROCK CYBERSECURITY - DAY 25
+NETWORK TRAFFIC ANALYZER
+======================================================================
+Capture Time: 2026-11-27 11:47:44.956405
+Total Packets: 30
+
+PROTOCOL SUMMARY
+----------------------------------------------------------------------
+TCP: 20
+DNS: 10
+
+PACKET DETAILS
+----------------------------------------------------------------------
+
+Packet 1
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: A
+
+Packet 2
+Protocol: DNS
+Source IP: fe80::26de:8aff:fe8a:cbd1
+Destination IP: fe80::6163:9ca0:f7df:4788
+Source Port: 53
+Destination Port: 50437
+TCP Flags: -
+
+Packet 3
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: A
+
+Packet 4
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: A
+
+Packet 5
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: A
+
+Packet 6
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: A
+
+Packet 7
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62272
+TCP Flags: PA
+
+Packet 8
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62272
+Destination Port: 443
+TCP Flags: A
+
+Packet 9
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: A
+
+Packet 10
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: A
+
+Packet 11
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: A
+
+Packet 12
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: A
+
+Packet 13
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: A
+
+Packet 14
+Protocol: TCP
+Source IP: 74.151.238.96
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62271
+TCP Flags: PA
+
+Packet 15
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62271
+Destination Port: 443
+TCP Flags: A
+
+Packet 16
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62272
+Destination Port: 443
+TCP Flags: A
+
+Packet 17
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62272
+Destination Port: 443
+TCP Flags: PA
+
+Packet 18
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62271
+Destination Port: 443
+TCP Flags: A
+
+Packet 19
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 74.151.238.96
+Source Port: 62271
+Destination Port: 443
+TCP Flags: PA
+
+Packet 20
+Protocol: TCP
+Source IP: 192.168.1.7
+Destination IP: 4.187.247.160
+Source Port: 62274
+Destination Port: 443
+TCP Flags: S
+
+Packet 21
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 62732
+Destination Port: 53
+TCP Flags: -
+
+Packet 22
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 57619
+Destination Port: 53
+TCP Flags: -
+
+Packet 23
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 60019
+Destination Port: 53
+TCP Flags: -
+
+Packet 24
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 49195
+Destination Port: 53
+TCP Flags: -
+
+Packet 25
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 49421
+Destination Port: 53
+TCP Flags: -
+
+Packet 26
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 52278
+Destination Port: 53
+TCP Flags: -
+
+Packet 27
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 55487
+Destination Port: 53
+TCP Flags: -
+
+Packet 28
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 51804
+Destination Port: 53
+TCP Flags: -
+
+Packet 29
+Protocol: DNS
+Source IP: fe80::6163:9ca0:f7df:4788
+Destination IP: fe80::26de:8aff:fe8a:cbd1
+Source Port: 56259
+Destination Port: 53
+TCP Flags: -
+
+Packet 30
+Protocol: TCP
+Source IP: 4.187.247.160
+Destination IP: 192.168.1.7
+Source Port: 443
+Destination Port: 62274
+TCP Flags: SA
+
+DNS QUERIES
+----------------------------------------------------------------------
+github.com
+edge.microsoft.com
+edge.microsoft.com
+edge.microsoft.com
+edge.microsoft.com
+edge.microsoft.com
+edge.microsoft.com
+config.edge.skype.com
+config.edge.skype.com
+config.edge.skype.com
+
+CAPTURE SUMMARY
+----------------------------------------------------------------------
+Total Packets: 30
+Unique DNS Queries: 3

@@ -1,0 +1,50 @@
+SQROCK CYBERSECURITY - PHASE 2
+MINI SOC DASHBOARD REPORT
+=======================================================
+Generated: 2026-11-27 15:23:26.495621
+Total Security Events: 5
+Total Alerts: 4
+
+SECURITY STATISTICS
+-------------------------------------------------------
+failed_logins: 8
+successful_logins: 3
+suspicious_ips: 3
+modified_files: 2
+new_files: 1
+deleted_files: 1
+
+SEVERITY SUMMARY
+-------------------------------------------------------
+HIGH: 3
+MEDIUM: 1
+LOW: 0
+INFO: 1
+
+SECURITY EVENTS
+-------------------------------------------------------
+
+Event: Repeated Failed Logins
+Source: 192.168.1.50
+Severity: HIGH
+Description: Multiple failed authentication attempts
+
+Event: Account Lockout
+Source: 192.168.1.50
+Severity: HIGH
+Description: User account locked out
+
+Event: File Modification
+Source: sample.txt
+Severity: MEDIUM
+Description: File hash differs from trusted baseline
+
+Event: Threat Feed Match
+Source: 203.0.113.45
+Severity: HIGH
+Description: Simulated training threat feed match
+
+Event: Successful Login
+Source: 192.168.1.20
+Severity: INFO
+Description: Successful authentication event

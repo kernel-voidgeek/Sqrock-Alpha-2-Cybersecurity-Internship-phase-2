@@ -1,0 +1,42 @@
+
+{
+  "project": "SQROCK Cybersecurity - Phase 2",
+  "failed_logins": 8,
+  "successful_logins": 3,
+  "suspicious_ips": 3,
+  "modified_files": 2,
+  "new_files": 1,
+  "deleted_files": 1,
+  "security_events": [
+    {
+      "type": "Repeated Failed Logins",
+      "source": "192.168.1.50",
+      "severity": "HIGH",
+      "description": "Multiple failed authentication attempts"
+    },
+    {
+      "type": "Account Lockout",
+      "source": "192.168.1.50",
+      "severity": "HIGH",
+      "description": "User account locked out"
+    },
+    {
+      "type": "File Modification",
+      "source": "sample.txt",
+      "severity": "MEDIUM",
+      "description": "File hash differs from trusted baseline"
+    },
+    {
+      "type": "Threat Feed Match",
+      "source": "203.0.113.45",
+      "severity": "HIGH",
+      "description": "Simulated training threat feed match"
+    },
+    {
+      "type": "Successful Login",
+      "source": "192.168.1.20",
+      "severity": "INFO",
+      "description": "Successful authentication event"
+    }
+  ]
+}

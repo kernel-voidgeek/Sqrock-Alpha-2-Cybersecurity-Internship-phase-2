@@ -7,7 +7,7 @@ import io
 
 app = Flask(__name__)
 
-DATA_FILE = "soc_data.json"
+DATA_FILE = os.path.join(os.path.dirname(os.path.abspath(__file__)), "soc_data.json")
 
 
 def create_sample_data():

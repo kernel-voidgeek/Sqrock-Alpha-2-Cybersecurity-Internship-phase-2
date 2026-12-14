@@ -1,0 +1,49 @@
+SQROCK CYBERSECURITY - DAY 22
+HTTP SECURITY HEADERS REPORT
+=================================================================
+Scan Time: 2026-11-23 12:17:59.173195
+Target: http://127.0.0.1:8000/
+HTTP Status: 404
+
+Header: Content-Security-Policy
+Status: MISSING
+Risk: HIGH
+Value: Not configured
+Description: Helps prevent XSS and content injection.
+-----------------------------------------------------------------
+Header: X-Frame-Options
+Status: MISSING
+Risk: MEDIUM
+Value: Not configured
+Description: Helps prevent clickjacking.
+-----------------------------------------------------------------
+Header: X-Content-Type-Options
+Status: MISSING
+Risk: MEDIUM
+Value: Not configured
+Description: Prevents MIME-type sniffing.
+-----------------------------------------------------------------
+Header: Strict-Transport-Security
+Status: N/A - HTTPS REQUIRED
+Risk: N/A
+Value: Not evaluated over HTTP
+Description: Enforces HTTPS connections.
+-----------------------------------------------------------------
+Header: Referrer-Policy
+Status: MISSING
+Risk: LOW
+Value: Not configured
+Description: Controls referrer information.
+-----------------------------------------------------------------
+Header: Permissions-Policy
+Status: MISSING
+Risk: LOW
+Value: Not configured
+Description: Controls browser feature permissions.
+-----------------------------------------------------------------
+
+SECURITY SUMMARY
+Headers checked: 6
+Headers present: 0
+Headers missing: 5
+Not applicable: 1

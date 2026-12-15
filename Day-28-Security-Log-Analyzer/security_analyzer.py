@@ -1,6 +1,8 @@
 
 import csv
 import os
+from flask import Flask
+app = Flask(__name__)
 from collections import Counter
 from datetime import datetime
 
